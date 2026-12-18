@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>DBD Practice</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/static/app.css?v=3">
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#/list">DBD Practice</a>
+  <nav>
+    <a href="#/list" data-nav="list">Problems</a>
+    <a href="#/quick" data-nav="quick">Quick round</a>
+    <a href="#/designs" data-nav="designs">Design cases</a>
+    <a href="#/mocks" data-nav="mocks">Mock exams</a>
+    <a href="#/progress" data-nav="progress">Progress</a>
+  </nav>
+  <div class="spacer"></div>
+  <div id="examclock" class="hidden"></div>
+  <a id="refsheet" href="/api/reference-sheet" target="_blank" title="SQL reference sheet (final)">Reference sheet</a>
+  <span class="sep"></span>
+  <label class="tiny" title="Editor font size">Font <button id="fontdown" class="mini">−</button><span id="fontsize">14</span><button id="fontup" class="mini">+</button></label>
+  <label class="tiny"><input type="checkbox" id="autocomplete"> Autocomplete</label>
+</header>
+<main id="view"></main>
+<div id="modal" class="hidden"><div class="modal-box"><div class="modal-head"><span id="modal-title"></span><button id="modal-close" class="mini">×</button></div><div id="modal-body"></div></div></div>
+<script src="/static/vendor/mermaid.min.js"></script>
+<script>var require = { paths: { vs: '/static/vendor/vs' } };</script>
+<script src="/static/vendor/vs/loader.js"></script>
+<script src="/static/app.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local PostgreSQL, passwords and progress (created on first start)
+runtime/
+data/
+
+# Course reference sheet (not mine to share)
+static/ref/
+
+# OS junk
+Thumbs.db
+.DS_Store
